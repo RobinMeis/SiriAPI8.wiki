@@ -1,0 +1,1 @@
+SiriAPI8 uses the IMAP implementation of Python to check your iCloud notes. You ask Siri to create a note for you with your own keyword and SiriAPI8 will react on the command you also said. Since the Apple servers are accessible from anywhere you have an internet connection, you can use SiriAPI also when you are not in your home network.

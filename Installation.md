@@ -23,3 +23,5 @@ These steps are mostly platform independent.
   3. Ensure that there is a file called setup.py. Otherwise you are in the wrong directory
   4. Install SiriAPI8 by running ```sudo python3 setup.py install``` on Linux, or on Windows ```"C:\PythonVersion\python.exe" setup.py install```
 3. If everything runs without problems or errors SiriAPI8 is successfully installed. If you experience any problems, don't hesitate to ask for help in the Issue tracker, you also might have found a bug ;)
+
+Now you can start writing your own Python3 scripts using SiriAPI8. Take a look in the example.py file and the API documentation.

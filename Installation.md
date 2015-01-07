@@ -17,4 +17,9 @@ These steps are mostly platform independent.
 1. First of all, you need to download SiriAPI8. Choose **one** of the following ways:
   * _Easy:_ You can download the ZIP Archive containing all required files from [here](https://github.com/HcDevel/SiriAPI8/archive/master.zip). Extract it at any location you want.
   * _Expert:_ You can clone this repository by running ```git clone https://github.com/HcDevel/SiriAPI8.git```. Please note that ```git``` has to be installed. You can do this on most Debian based systems by running ```sudo apt-get install git```. Clone at any directory you want
-1. 
+2. Now you'll have to install the Python module
+  1. Open a terminal (on Linux) or CMD (on Windows)
+  2. Navigate into the directory where you have unpacked / cloned SiriAPI8. On Windows and Linux this will be done by using cd <directory>
+  3. Ensure that there is a file called setup.py. Otherwise you are in the wrong directory
+  4. Install SiriAPI8 by running ```sudo python3 setup.py install``` on Linux, or on Windows ```"C:\PythonVersion\python.exe" setup.py install```
+3. If everything runs without problems or errors SiriAPI8 is successfully installed. If you experience any problems, don't hesitate to ask for help in the Issue tracker, you also might have found a bug ;)

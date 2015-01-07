@@ -5,4 +5,4 @@ The version number consists of 3 integers, each seperated by a dot (.). The firs
 The second number shows feature updates (main version). When there are released new features to the API this number will change.
 The third number represents the bugs which were fixed in the main version (based on feature number). With a feature update, this number is reset to zero.
 
-8.3.2 would mean that SiriAPI is compatible with iOS8, 3 feature updates were released and after the last feature release 2 bugs were fixed.
+8.3.2 would mean that SiriAPI is compatible with iOS8, 3 feature updates were released in this major version and after the last feature release 2 bugs were fixed.

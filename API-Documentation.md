@@ -34,14 +34,15 @@ Closes connection to iCloud
 ***
 SiriAPI.**action.add**(find, call)
 
-Creates a new action based on the search criteria _find_ for which will run function _call_ if the spoken text matches. Read more about Search Criteria & Wildcards
+Creates a new action based on the search criteria _find_ which will run function _call_ if the spoken text matches. An example for a valid criteria is `[['switch light', '*'], ['switch lamp', '*'], 'exact sentence']`. The hole criteria has to be in brackets. Stars (*) mark wildcards. At these points any word is valid and will be passed to the function call as a list in the wildcards parameter. There is no limit for wildcards. They have to be seperated from normal text parts. It is possible to declare multiple statements. Each statement has to be in brackets.
+Single keywords must not be in brackets and will only trigger an action if the exact sentence is said.
 
 Returns the ID of the action **(int)**
 ***
 
 SiriAPI.**action.modify**(id, find, call)
 
-Modifies _find_ and _call_ of the action with the ID _id_. If _find_ or _call_ are set as -1 the old value will be kept. Changing _call_ of _id_ 0, you can set your own not found function. Changing _find_ does not affect the not found function.
+Modifies _find_ and _call_ of the action with the ID _id_. If _find_ or _call_ are set as -1 the old value will be kept. Changing _call_ of _id_ 0, you can set your own not found function. Changing _find_ does not affect the not found function. Possible values for find are explained for **action.add**
 Returns **(boolean)**, True if _id_ was found, otherwise False
 ***
 

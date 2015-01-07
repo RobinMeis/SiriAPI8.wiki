@@ -35,3 +35,9 @@ SiriAPI.**action.modify**(id, find, call)
 Modifies _find_ and _call_ of the action with the ID _id_. If _find_ or _call_ are set as -1 the old value will be kept. Changing _call_ of _id_ 0, you can set your own not found function. Changing _find_ does not affect the not found function.
 Returns **(boolean)**, True if _id_ was found, otherwise False
 ***
+
+SiriAPI.**action.remove**(id)
+
+Remove action with the ID _id_
+Returns **(boolean)**, **True** if _id_ was found, otherwise **False**. The error action _id_ 0 can't be deleted. It will return **False**.
+***

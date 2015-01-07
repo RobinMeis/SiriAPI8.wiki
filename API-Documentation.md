@@ -58,6 +58,11 @@ Lists all actions in a list
 ***
 
 ## Advanced Functions
+SiriAPI.**set_keyword**(keyword)
+
+Changes the keyword from iPhone to any string
+***
+
 
 SiriAPI.**get_version**()
 

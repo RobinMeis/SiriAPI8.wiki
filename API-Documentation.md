@@ -1,6 +1,6 @@
 This page describes each feature of SiriAPI8.
 ## Example
-This example will respond to hello followed by any word with You said hello to any word
+This example will respond to hello followed by any word with "You said hello to any word"
 
 ```python
 from SiriAPI8.SiriAPI import *

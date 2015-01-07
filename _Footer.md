@@ -1,1 +1,1 @@
-Siri-API has been developed by [Robin Meis](http://robin-meis.smartnoob.de)
+SiriAPI8 has been developed by [Robin Meis](http://robin-meis.smartnoob.de)

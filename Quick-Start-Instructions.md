@@ -5,4 +5,4 @@ These instructions require, that you already installed SiriAPI8 as described [he
 3. Change your Email address to your iCloud Mail address and the password
 4. Now you can run example.py as described in the installation instructions
 5. Open Siri and say ```create note iphone (anything you want)```
-6. The default function will return an error because the command wasn't recognized but now you can start and create one
+6. The default function will return an error because the command wasn't recognized but now you can start and create one. You find more instructions in the API Documentation

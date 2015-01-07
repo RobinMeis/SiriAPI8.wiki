@@ -23,6 +23,15 @@ SiriAPI.disconnect() #Close connection
 Creates a new object of SiriAPI8. Requires your iCloud Mail and password
 ***
 
+SiriAPI.**connect**()
+
+Connects to iCloud with the specified email and password
+***
+
+SiriAPI.**disconnect**()
+
+Closes connection to iCloud
+***
 SiriAPI.**action.add**(find, call)
 
 Creates a new action based on the search criteria _find_ for which will run function _call_ if the spoken text matches. Read more about Search Criteria & Wildcards
@@ -40,4 +49,16 @@ SiriAPI.**action.remove**(id)
 
 Remove action with the ID _id_
 Returns **(boolean)**, **True** if _id_ was found, otherwise **False**. The error action _id_ 0 can't be deleted. It will return **False**.
+***
+
+SiriAPI.**action.list**()
+
+Lists all actions in a list
+***
+
+## Advanced Functions
+
+SiriAPI.**get_version**()
+
+Returns the version of SiriAPI8 in a string
 ***

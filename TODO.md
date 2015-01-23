@@ -2,4 +2,5 @@ On this page you can find my TODO list and my next plans with SiriAPI8. Feel fre
 
 - [ ] Release Version 8.1.0
   - [ ] Pushover integration
-  - [ ] Maybe free services
+    - [ ] Maybe free services
+  - [ ] Push update information

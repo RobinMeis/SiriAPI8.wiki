@@ -1,0 +1,1 @@
+To update SiriAPI8, just run the steps described in [SiriAPI8 Installation](https://github.com/HcDevel/SiriAPI8/wiki/Installation#siriapi8-installation) again

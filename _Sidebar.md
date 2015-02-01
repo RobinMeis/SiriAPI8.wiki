@@ -2,6 +2,7 @@
 **Setup**
 * [Installation](https://github.com/HcDevel/SiriAPI8/wiki/Installation)
 * [Quick Start Instructions](https://github.com/HcDevel/SiriAPI8/wiki/Quick-Start-Instructions)
+* [Migration from SiriAPI](https://github.com/HcDevel/SiriAPI8/wiki/Migration-from-SiriAPI-to-SiriAPI8)
 * [API Documentation](https://github.com/HcDevel/SiriAPI8/wiki/API-Documentation)
 * [Update](https://github.com/HcDevel/SiriAPI8/wiki/Update)
 

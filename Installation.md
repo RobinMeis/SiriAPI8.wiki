@@ -22,7 +22,7 @@ These steps are mostly platform independent.
   2. Navigate into the directory where you have unpacked / cloned SiriAPI8. On Windows and Linux this will be done by using cd <directory>
   3. Ensure that there is a file called setup.py. Otherwise you are in the wrong directory
   4. Install SiriAPI8 by running ```sudo python3 setup.py install``` on Linux, or on Windows ```"C:\PythonVersion\python.exe" setup.py install```
-     If you experience problems during the installation (see issue #2), install setuptools using `sudo apt-get install python3-setuptools`. On other systems you can follow [these instructions](https://pypi.python.org/pypi/setuptools).
+     If you experience problems during the installation (see issue [#2](https://github.com/HcDevel/SiriAPI8/issues/2)), install setuptools using `sudo apt-get install python3-setuptools`. On other systems you can follow [these instructions](https://pypi.python.org/pypi/setuptools).
 3. If everything runs without problems or errors SiriAPI8 is successfully installed. If you experience any problems, don't hesitate to ask for help in the Issue tracker, you also might have found a bug ;)
 
 Now you can start writing your own Python3 scripts using SiriAPI8. Take a look at the [Quick Start Guide](https://github.com/HcDevel/SiriAPI8/wiki/Quick-Start-Instructions), in the [example.py](https://github.com/HcDevel/SiriAPI8/blob/master/example.py) file (you have also a local copy) and the [API Documentation](https://github.com/HcDevel/SiriAPI8/wiki/API-Documentation).

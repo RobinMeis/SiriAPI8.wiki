@@ -9,7 +9,14 @@ SiriAPI8 is based on Python 3, a powerful scripting language. Since Python is pl
 * By default there isn't any command registered which you could use in CMD to run a script. You'll need to modify your %PATH% variable or call Python using ```"C:\PythonVersion\python.exe"``` (brackets are required)
 
 ### Mac OS X
-SiriAPI8 should be also compatible with Mac OS X since Python is available for this platform but I can't give any support for this since I do not own a Mac. If you know how to use SiriAPI8 under Mac OS X, feel free to edit this page.
+
+1. [Open this link](http://www.python.org/ftp/python/3.2.3/python-3.2.3-macosx10.6.dmg)
+2. Double click on the installer and follow the instructions.
+3. Go to programs -> Utility's -> Open Terminal
+4. Now run the following command: ```git clone https://github.com/HcDevel/SiriAPI8.git```
+5. Now do: ```cd SiriAPI8```
+6. And finally run ```sudo python3 setup.py install```
+If you experience problems during the installation (see issue [#2](https://github.com/HcDevel/SiriAPI8/issues/2)), install setuptools using ```curl https://bootstrap.pypa.io/ez_setup.py -o - | python```.
 
 ## SiriAPI8 Installation
 These steps are mostly platform independent.
